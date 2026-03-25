@@ -1,0 +1,10 @@
+{
+  "name": "partystarter2",
+  "main": "src/server.js",
+  "serve": {
+    "path": "public",
+    "build": {
+      "entry": "public/app.js"
+    }
+  }
+}

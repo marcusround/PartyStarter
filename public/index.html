@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PartyKit + p5 Canvas</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        color: #111827;
+        background: #f3f4f6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 24px;
+      }
+
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+      }
+
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        margin-bottom: 16px;
+      }
+
+      .toolbar label {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        font-size: 14px;
+      }
+
+      .card {
+        background: #ffffff;
+        border: 1px solid #d1d5db;
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 8px 24px rgba(17, 24, 39, 0.08);
+      }
+
+      #canvas-root canvas {
+        display: block;
+        border-radius: 8px;
+      }
+
+      .hint {
+        margin-top: 12px;
+        font-size: 14px;
+        color: #4b5563;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>PartyKit + p5 Multiplayer Canvas</h1>
+      <div class="toolbar">
+        <label>
+          Color
+          <input id="color-picker" type="color" value="#111111" />
+        </label>
+        <label>
+          Brush size
+          <input id="brush-size" type="range" min="1" max="24" value="4" />
+        </label>
+        <span id="status">Connecting...</span>
+      </div>
+
+      <div class="card">
+        <div id="canvas-root"></div>
+        <p class="hint">Open this page in two tabs and draw in one to see the other update.</p>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+    <script type="module" src="./dist/app.js"></script>
+  </body>
+</html>
