@@ -1,5 +1,5 @@
 {
-  "name": "partystarter2",
+  "name": "partystarter",
   "main": "src/server.js",
   "serve": {
     "path": "public",
